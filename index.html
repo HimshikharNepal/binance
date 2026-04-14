@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>USDT Seller - Himshikhar Nepal</title>
+  <style>
+    body {
+      font-family: Arial;
+      background: #0f172a;
+      color: white;
+      text-align: center;
+      padding: 40px;
+    }
+    .card {
+      background: #1e293b;
+      padding: 20px;
+      border-radius: 12px;
+      width: 400px;
+      margin: auto;
+      box-shadow: 0 0 10px rgba(0,0,0,0.5);
+    }
+    button {
+      padding: 10px 20px;
+      background: #22c55e;
+      border: none;
+      color: white;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+    input {
+      padding: 10px;
+      width: 90%;
+      margin: 10px;
+      border-radius: 8px;
+      border: none;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <h2>💰 USDT for Sale</h2>
+    <h3>Seller: Himshikhar Nepal</h3>
+    
+    <p>Available: <b>3000 USDT</b></p>
+
+    <h4>Supported Wallets:</h4>
+    <p>TRC20 | ERC20 | BEP20</p>
+
+    <h4>Buy Now</h4>
+    <input type="text" placeholder="Enter your wallet address" id="wallet">
+    <input type="number" placeholder="Amount (USDT)" id="amount">
+
+    <button onclick="buy()">Buy USDT</button>
+
+    <p id="msg"></p>
+  </div>
+
+  <script>
+    function buy() {
+      let wallet = document.getElementById("wallet").value;
+      let amount = document.getElementById("amount").value;
+
+      if(wallet === "" || amount === "") {
+        document.getElementById("msg").innerHTML = "❌ Fill all fields";
+        return;
+      }
+
+      document.getElementById("msg").innerHTML =
+        "✅ Request submitted! Contact seller for payment.";
+    }
+  </script>
+
+</body>
+</html>
